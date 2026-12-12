@@ -1,0 +1,71 @@
+{
+  "lesson": "01-vectors",
+  "questions": [
+    {
+      "q": "Dot product of [1,2,3] and [4,5,6]?",
+      "choices": [
+        "32",
+        "21",
+        "15",
+        "36"
+      ],
+      "answer": 0,
+      "why": "1\u00b74 + 2\u00b75 + 3\u00b76 = 4 + 10 + 18 = 32."
+    },
+    {
+      "q": "Cosine similarity of perpendicular vectors?",
+      "choices": [
+        "1",
+        "-1",
+        "0",
+        "Undefined"
+      ],
+      "answer": 2,
+      "why": "Perpendicular means no shared direction: 0."
+    },
+    {
+      "q": "Why normalize before comparing embeddings?",
+      "choices": [
+        "To make numbers smaller",
+        "So length does not dominate; only direction (meaning) counts",
+        "To avoid negative numbers",
+        "It is required by Python"
+      ],
+      "answer": 1,
+      "why": "Cosine similarity compares direction only."
+    },
+    {
+      "q": "Norm of [3, 4]?",
+      "choices": [
+        "7",
+        "5",
+        "25",
+        "12"
+      ],
+      "answer": 1,
+      "why": "\u221a(3\u00b2+4\u00b2) = \u221a25 = 5."
+    },
+    {
+      "q": "What happens normalizing [0, 0]?",
+      "choices": [
+        "Returns [0, 0]",
+        "Returns [1, 1]",
+        "Division by zero \u2014 undefined direction",
+        "Returns [0.5, 0.5]"
+      ],
+      "answer": 2,
+      "why": "The zero vector has no direction to normalize."
+    },
+    {
+      "q": "A dot product is negative when vectors\u2026",
+      "choices": [
+        "Are both long",
+        "Point in opposite directions",
+        "Are perpendicular",
+        "Have different dimensions"
+      ],
+      "answer": 1,
+      "why": "Opposite directions give a negative dot product."
+    }
+  ]
+}
