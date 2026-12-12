@@ -1,0 +1,71 @@
+{
+  "lesson": "01-tokenizer",
+  "questions": [
+    {
+      "q": "BPE training repeatedly merges\u2026",
+      "choices": [
+        "The rarest pair",
+        "The most frequent adjacent pair",
+        "Random pairs",
+        "The longest words"
+      ],
+      "answer": 1,
+      "why": "Frequency-driven merging is the whole algorithm."
+    },
+    {
+      "q": "Why the </w> end-of-word marker?",
+      "choices": [
+        "Decoration",
+        "So word-final pieces differ from word-internal ones",
+        "To save memory",
+        "Required by Python"
+      ],
+      "answer": 1,
+      "why": "It preserves word boundary information through merges."
+    },
+    {
+      "q": "Encoding applies merges\u2026",
+      "choices": [
+        "In any order",
+        "Longest first",
+        "In the exact order learned during training",
+        "Alphabetically"
+      ],
+      "answer": 2,
+      "why": "Merge order is the learned model; replay it exactly."
+    },
+    {
+      "q": "A word never seen in training will\u2026",
+      "choices": [
+        "Crash the tokenizer",
+        "Become one unknown token",
+        "Break into known pieces/characters",
+        "Be deleted"
+      ],
+      "answer": 2,
+      "why": "Character-level start guarantees a fallback."
+    },
+    {
+      "q": "Bigger vocabulary means\u2026",
+      "choices": [
+        "Longer sequences",
+        "Shorter sequences but a bigger embedding table",
+        "Better spelling",
+        "Fewer merges"
+      ],
+      "answer": 1,
+      "why": "The classic vocab-size trade-off."
+    },
+    {
+      "q": "Why do non-English texts often cost more tokens?",
+      "choices": [
+        "They are longer",
+        "Tokenizer training data skews English, so merges fit it best",
+        "Unicode is slower",
+        "They use more spaces"
+      ],
+      "answer": 1,
+      "why": "Merges reflect training frequencies."
+    }
+  ]
+}
