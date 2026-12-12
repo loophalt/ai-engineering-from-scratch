@@ -1,0 +1,71 @@
+{
+  "lesson": "01-dev-environment",
+  "questions": [
+    {
+      "q": "Why one virtual environment per project?",
+      "choices": [
+        "It makes Python faster",
+        "Projects' dependencies cannot break each other",
+        "It is required by git",
+        "It saves disk space"
+      ],
+      "answer": 1,
+      "why": "Isolation: one project's upgrades never break another project."
+    },
+    {
+      "q": "`pip list` shows a package but your script cannot import it. Likely cause?",
+      "choices": [
+        "The package is broken",
+        "You installed into a different interpreter than the one running the script",
+        "Python needs a restart",
+        "The file name is wrong"
+      ],
+      "answer": 1,
+      "why": "Classic wrong-interpreter problem \u2014 check which python3 is active."
+    },
+    {
+      "q": "What does check_env.py exit with when a tool is missing?",
+      "choices": [
+        "0",
+        "It crashes with a traceback",
+        "A non-zero code",
+        "It installs the tool"
+      ],
+      "answer": 2,
+      "why": "Non-zero exit is how scripts signal failure to shells and CI."
+    },
+    {
+      "q": "Which Python version does this curriculum require?",
+      "choices": [
+        "2.7+",
+        "3.6+",
+        "3.10+",
+        "Any version"
+      ],
+      "answer": 2,
+      "why": "3.10+ for modern typing and match statements."
+    },
+    {
+      "q": "Why avoid `sudo pip install`?",
+      "choices": [
+        "It is slower",
+        "It can break system packages and needs no admin inside a venv",
+        "pip forbids it",
+        "It deletes the venv"
+      ],
+      "answer": 1,
+      "why": "System Python belongs to the OS; your venv belongs to you."
+    },
+    {
+      "q": "First command to run when 'it works on my machine' disagrees with a teammate?",
+      "choices": [
+        "Reinstall Python",
+        "Compare `python3 --version` and `which python3` on both machines",
+        "Delete the repo",
+        "Upgrade pip"
+      ],
+      "answer": 1,
+      "why": "Version and interpreter path explain most environment disagreements."
+    }
+  ]
+}
