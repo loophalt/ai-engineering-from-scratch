@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="AI Engineering from Scratch">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#052e22"/>
+      <stop offset="0.55" stop-color="#065f46"/>
+      <stop offset="1" stop-color="#92400e"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.6" stop-color="#a7f3d0"/>
+      <stop offset="1" stop-color="#fcd34d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <!-- network edges -->
+  <g stroke="#34d399" stroke-opacity="0.35" stroke-width="1.5">
+    <path id="e1" d="M820 70 L940 110 L1060 60" fill="none"/>
+    <path id="e2" d="M820 160 L940 110 L1060 170" fill="none"/>
+    <path id="e3" d="M820 250 L940 210 L1060 260" fill="none"/>
+    <path id="e4" d="M940 110 L940 210" fill="none"/>
+    <path id="e5" d="M820 70 L940 210 L1060 60" fill="none"/>
+  </g>
+  <!-- travelling signals -->
+  <circle r="5" fill="#f59e0b"><animateMotion dur="3s" repeatCount="indefinite"><mpath href="#e1"/></animateMotion></circle>
+  <circle r="5" fill="#34d399"><animateMotion dur="4s" begin="0.7s" repeatCount="indefinite"><mpath href="#e2"/></animateMotion></circle>
+  <circle r="5" fill="#fcd34d"><animateMotion dur="3.5s" begin="1.3s" repeatCount="indefinite"><mpath href="#e3"/></animateMotion></circle>
+  <circle r="4" fill="#a7f3d0"><animateMotion dur="5s" begin="0.3s" repeatCount="indefinite"><mpath href="#e5"/></animateMotion></circle>
+  <!-- nodes -->
+  <g fill="#ecfdf5">
+    <circle cx="820" cy="70" r="10"><animate attributeName="r" values="10;13;10" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="820" cy="160" r="10"><animate attributeName="r" values="10;13;10" dur="2.4s" begin="0.4s" repeatCount="indefinite"/></circle>
+    <circle cx="820" cy="250" r="10"><animate attributeName="r" values="10;13;10" dur="2.4s" begin="0.8s" repeatCount="indefinite"/></circle>
+    <circle cx="940" cy="110" r="13" fill="#f59e0b"><animate attributeName="r" values="13;16;13" dur="2s" repeatCount="indefinite"/></circle>
+    <circle cx="940" cy="210" r="13" fill="#10b981"><animate attributeName="r" values="13;16;13" dur="2s" begin="0.5s" repeatCount="indefinite"/></circle>
+    <circle cx="1060" cy="60" r="10"><animate attributeName="r" values="10;13;10" dur="2.4s" begin="0.2s" repeatCount="indefinite"/></circle>
+    <circle cx="1060" cy="170" r="10"><animate attributeName="r" values="10;13;10" dur="2.4s" begin="0.6s" repeatCount="indefinite"/></circle>
+    <circle cx="1060" cy="260" r="10"><animate attributeName="r" values="10;13;10" dur="2.4s" begin="1s" repeatCount="indefinite"/></circle>
+  </g>
+  <text x="60" y="118" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" fill="url(#title)">AI Engineering</text>
+  <text x="60" y="178" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" fill="url(#title)">from Scratch</text>
+  <text x="62" y="222" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#d1fae5">Build every mechanism by hand. Then use the library.</text>
+  <text x="62" y="262" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#fcd34d">20 phases · vectors → transformers → agents · by Hukix</text>
+</svg>
