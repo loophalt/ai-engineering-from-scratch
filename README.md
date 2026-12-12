@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/hero.svg" alt="AI Engineering from Scratch — animated neural network banner" width="100%"/>
+
 # 🧠 AI Engineering from Scratch
 
 ### Build every mechanism by hand. *Then* use the library.
@@ -74,6 +76,18 @@ every time.
 | 17 | 🏭 **[Infrastructure & Production](phases/17-infrastructure-and-production/)** | Serve a model with measured latency, cost and uptime. | 10 | ⚪ Planned |
 | 18 | 🛡️ **[Ethics, Safety & Alignment](phases/18-ethics-safety-alignment/)** | Red-team your own system and write its safety case. | 10 | ⚪ Planned |
 | 19 | 🏆 **[Capstone Projects](phases/19-capstone-projects/)** | A shipped AI product with users, evals and a public write-up. | 10 | ⚪ Planned |
+
+## 🗺️ The learning journey
+
+```mermaid
+flowchart LR
+    A["🛠️ Setup<br/>00"] --> B["🧮 Math<br/>01"] --> C["📊 Classical ML<br/>02"] --> D["🧠 Deep Learning<br/>03"]
+    D --> E["👁️ Vision · 💬 NLP · 🎙️ Speech<br/>04-06"] --> F["🔀 Transformers<br/>07"]
+    F --> G["🤖 LLMs from Scratch<br/>10"] --> H["🏗️ LLM Engineering<br/>11"]
+    H --> I["🔌 Tools & Protocols<br/>13"] --> J["🕵️ Agents<br/>14-16"] --> K["🏆 Capstone<br/>19"]
+    F --> L["🎨 Generative · 🎮 RL<br/>08-09"]
+    H --> M["🏭 Production · 🛡️ Safety<br/>17-18"]
+```
 
 ## 🧭 Learning paths
 
